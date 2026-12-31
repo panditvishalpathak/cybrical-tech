@@ -145,7 +145,7 @@ const connectDB = async () => {
     try {
       console.log("Connecting to MongoDB Atlas...");
       await mongoose.connect(atlasURI, {
-        serverSelectionTimeoutMS: 3000,
+        serverSelectionTimeoutMS: 10000,
       });
       console.log("MongoDB Atlas connected successfully ✅");
       return;
